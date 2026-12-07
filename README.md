@@ -26,13 +26,22 @@
 | [tresCilindros](./graficosSvg/tresCilindros.svg)  | Gráfico de Inkscape de la vista con tres cilindros neumáticos. |
 
 
-### Carpeta "VistasWeb"
+### Carpeta "vistasWeb"
 
 | Archivo                                           | Descripción                                                                                         |
 |---------------------------------------------------|-----------------------------------------------------------------------------------------------------|
 | [unCilindro](./vistasWeb/unCilindro.html)         | Archivo .html servido por la aplicación cuando se selecciona la vista de un cilindro neumático.     |
 | [dosCilindros](./vistasWeb/dosCilindros.html)     | Archivo .html servido por la aplicación cuando se selecciona la vista de dos cilindros neumáticos.  |
 | [tresCilindros](./vistasWeb/tresCilindros.html)   | Archivo .html servido por la aplicación cuando se selecciona la vista de tres cilindros neumáticos. |
+
+
+### Carpeta "vistasPrevias"
+
+| Archivo                                    | Descripción                                                                                                                         |
+|--------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| [prevUno](./vistasPrevias/prevUno.png)     | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con un cilindro neumático.     |
+| [prevDos](./vistasPrevias/prevDos.png)     | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con dos cilindros neumáticos.  |
+| [prevTres](./vistasPrevias/prevTres.png)   | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con tres cilindros neumáticos. |
 
 ### GUI folder
 
