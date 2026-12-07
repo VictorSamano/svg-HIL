@@ -46,11 +46,11 @@
 
 ### Aplicación
 
-| Archivo                                    | Descripción                                                                                                                         |
-|--------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| [neumaticSIM.py](./neumaticSIM.py)     | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con un cilindro neumático.     |
-| [neumaticSIM.zip](./neumaticSIM.zip)     | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con dos cilindros neumáticos.  |
-| [icono.ico](./icono.ico)   | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con tres cilindros neumáticos. |
+| Archivo                                  | Descripción                                                        |
+|------------------------------------------|--------------------------------------------------------------------|
+| [neumaticSIM.py](./neumaticSIM.py)       | Código del servidor.                                               |
+| [neumaticSIM.zip](./neumaticSIM.zip)     | Contiene el ejecutable neumaticSIM.exe listo para usarse.          |
+| [icono.ico](./icono.ico)                 | Ícono de la aplicación y para mostrar en la pestaña del navegador. |
 
 ---
 
