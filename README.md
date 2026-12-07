@@ -19,20 +19,20 @@
 
 ### Carpeta "graficosSvg"
 
-| Archivo                       | Descripción                                                                                                                 |
-|-----------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| [unCilindro](./graficosSvg/unCilindro.svg)         | Gráfico de Inkscape de la vista con un cilindro neumático. |
-| [dosCilindros](./graficosSvg/dosCilindros.svg)     | Gráfico de Inkscape de la vista con dos cilindros neumáticos.  |
-| [tresCilindros](./graficosSvg/tresCilindros.svg)  | Gráfico de Inkscape de la vista con tres cilindros neumáticos.  |
+| Archivo                                           | Descripción                                                    |
+|---------------------------------------------------|----------------------------------------------------------------|
+| [unCilindro](./graficosSvg/unCilindro.svg)        | Gráfico de Inkscape de la vista con un cilindro neumático.     |
+| [dosCilindros](./graficosSvg/dosCilindros.svg)    | Gráfico de Inkscape de la vista con dos cilindros neumáticos.  |
+| [tresCilindros](./graficosSvg/tresCilindros.svg)  | Gráfico de Inkscape de la vista con tres cilindros neumáticos. |
 
 
 ### Carpeta "VistasWeb"
 
-| Archivo                       | Descripción                                                                                                                 |
-|---------------||------------------------------------------------------------------------------------------------|
-| [Ball & Beam](./Emulator/Ball%20&%20Beam) | CMake build configuration and source code for Ball & Beam emulator |
-| [Gear Motor](./Emulator/Gear%20Motor)     | CMake build configuration and source code for Gear Motor emulator  |
-| [Motor](./Emulator/Motor)                 | CMake build configuration and source code for Motor emulator       |
+| Archivo                                           | Descripción                                                                                         |
+|---------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| [unCilindro](./vistasWeb/unCilindro.html)         | Archivo .html servido por la aplicación cuando se selecciona la vista de un cilindro neumático.     |
+| [dosCilindros](./vistasWeb/dosCilindros.html)     | Archivo .html servido por la aplicación cuando se selecciona la vista de dos cilindros neumáticos.  |
+| [tresCilindros](./vistasWeb/tresCilindros.html)   | Archivo .html servido por la aplicación cuando se selecciona la vista de tres cilindros neumáticos. |
 
 ### GUI folder
 
