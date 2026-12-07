@@ -1,6 +1,4 @@
-# Didactic Hardware-in-the-Loop Platform: A Low-Cost Open-Source Approach
-
-**IEEE LATAM Submission ID**: 9619
+# XXXXX XXXXXXX
 
 ---
 
@@ -56,5 +54,5 @@
 
 ## 📬 Contact
 
-For questions or replication of results:  
+Si tienes dudas escribe a la dirección: 
 📧 [victor.samano@itcelaya.edu.mx](mailto:victor.samano@itcelaya.edu.mx)
