@@ -48,9 +48,9 @@
 
 | Archivo                                    | Descripción                                                                                                                         |
 |--------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| [neumaticSim.py](./vistasPrevias/prevUno.png)     | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con un cilindro neumático.     |
-| [prevDos](./vistasPrevias/prevDos.png)     | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con dos cilindros neumáticos.  |
-| [prevTres](./vistasPrevias/prevTres.png)   | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con tres cilindros neumáticos. |
+| [neumaticSIM.py](./neumaticSIM.py)     | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con un cilindro neumático.     |
+| [neumaticSIM.zip](./neumaticSIM.zip)     | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con dos cilindros neumáticos.  |
+| [icono.ico](./icono.ico)   | Archivo .png que se muestra en la sección de vista previa de la aplicación al seleccionar el sistema con tres cilindros neumáticos. |
 
 ---
 
