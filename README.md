@@ -21,10 +21,10 @@
 
 | Archivo                       | Descripción                                                                                                                 |
 |-----------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| [unCilindro](./graficosSvg/unCilindro.svg)         | Arduino code implementing a PD controller for the Ball & Beam system |
-| [Ball_Beam_P_control](./CUT/Ball_Beam_P_control/Ball_Beam_P_control.ino)     | Ball_Beam_P_control.ino           | Arduino code implementing a P controller for the Ball & Beam system  |
-| [Gear_Motor_P_control](./CUT/Gear_Motor_P_control/Gear_Motor_P_control.ino)  | Gear_Motor_P_control.ino          | Arduino code implementing a P controller for the Gear Motor system   |
-| [Motor_PI_control](./CUT/Motor_PI_control/Motor_PI_control.ino)              | Motor_PI_control.ino              | Arduino code implementing a PI controller for the Motor system       |
+| [unCilindro](./graficosSvg/unCilindro.svg)         | Gráfico de Inkscape de la vista con un cilindro neumático. |
+| [dosCilindros](./graficosSvg/dosCilindros.svg)     | Gráfico de Inkscape de la vista con dos cilindros neumáticos.  |
+| [tresCilindros](./graficosSvg/tresCilindros.svg)  | Gráfico de Inkscape de la vista con tres cilindros neumáticos.  |
+
 
 ### Emulator folder
 
