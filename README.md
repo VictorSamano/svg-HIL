@@ -52,7 +52,7 @@
 
 ---
 
-## 📬 Contact
+## 📬 Contacto
 
 Si tienes dudas escribe a la dirección: 
 📧 [victor.samano@itcelaya.edu.mx](mailto:victor.samano@itcelaya.edu.mx)
